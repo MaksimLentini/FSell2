@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><%- include('partials/head', { pageTitle: 'Разместить лот' }) %></head>
+<body>
+<%- include('partials/header') %>
+
+<div class="container">
+  <div class="form-card wide">
+    <h1>Разместить лот на продажу</h1>
+    <div class="sub">Заполните информацию — лот появится в каталоге сразу после публикации</div>
+    <form action="/sell" method="POST">
+      <div class="field-row">
+        <div class="field">
+          <label>Игра</label>
+          <select name="gameId" id="gameId" required>
+            <% games.forEach(function(g){ %>
+              <option value="<%= g.id %>" data-categories="<%= g.categories.join('|') %>"><%= g.name %></option>
+            <% }) %>
+          </select>
+        </div>
+        <div class="field">
+          <label>Категория</label>
+          <select name="category" id="category" required></select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Название лота</label>
+        <input type="text" name="title" required maxlength="90" placeholder="Например: Аккаунт 50 lvl, редкие скины">
+      </div>
+
+      <div class="field">
+        <label>Описание</label>
+        <textarea name="description" placeholder="Опишите товар подробно: что входит, условия передачи, гарантия"></textarea>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label>Цена, ₽</label>
+          <input type="number" name="price" min="1" required placeholder="1000">
+        </div>
+        <div class="field">
+          <label>Количество</label>
+          <input type="number" name="amount" min="1" value="1" required>
+        </div>
+      </div>
+
+      <button class="btn btn-accent btn-block" type="submit">Опубликовать лот</button>
+    </form>
+  </div>
+</div>
+
+<%- include('partials/footer') %>
+<script>
+  const gameSelect = document.getElementById('gameId');
+  const categorySelect = document.getElementById('category');
+  function fillCategories() {
+    const opt = gameSelect.options[gameSelect.selectedIndex];
+    const cats = opt.dataset.categories.split('|');
+    categorySelect.innerHTML = cats.map(c => `<option value="${c}">${c}</option>`).join('');
+  }
+  gameSelect.addEventListener('change', fillCategories);
+  fillCategories();
+</script>
+</body>
+</html>

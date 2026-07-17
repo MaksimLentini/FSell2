@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><%- include('partials/head', { pageTitle: 'Поиск: ' + q }) %></head>
+<body>
+<%- include('partials/header') %>
+
+<div class="container section">
+  <div class="section-head"><h2>Результаты по запросу «<%= q %>»</h2></div>
+
+  <% if (!q) { %>
+    <p class="muted">Введите запрос в поиске сверху.</p>
+  <% } else if (matchedGames.length === 0 && matchedOffers.length === 0) { %>
+    <div class="empty-state">
+      <div class="big">🔍</div>
+      <p>Ничего не найдено. Попробуйте другой запрос.</p>
+    </div>
+  <% } else { %>
+    <% if (matchedGames.length) { %>
+      <div class="search-section" style="margin-bottom:28px">
+        <h2>Игры</h2>
+        <div class="game-grid">
+          <% matchedGames.forEach(function(g){ %>
+            <a class="game-card" href="/game/<%= g.id %>">
+              <span class="icon"><%= g.icon %></span>
+              <h3><%= g.name %></h3>
+            </a>
+          <% }) %>
+        </div>
+      </div>
+    <% } %>
+
+    <% if (matchedOffers.length) { %>
+      <div class="search-section">
+        <h2>Лоты</h2>
+        <div class="offer-list">
+          <% matchedOffers.forEach(function(o){ %>
+            <a class="offer-row" href="/offer/<%= o.id %>" style="--rc: var(--rarity-<%= o.rarity %>)">
+              <span class="rc-bar"></span>
+              <span class="title-col">
+                <span class="name"><%= o.title %></span>
+                <span class="sub"><%= gameLookup[o.gameId] ? gameLookup[o.gameId].name : '' %></span>
+              </span>
+              <span class="seller-col"><%= o.seller.username %></span>
+              <span class="amount-col">×<%= o.amount %></span>
+              <span class="price-col"><%= o.price %> ₽</span>
+            </a>
+          <% }) %>
+        </div>
+      </div>
+    <% } %>
+  <% } %>
+</div>
+
+<%- include('partials/footer') %>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><%- include('partials/head', { pageTitle: offer.title }) %></head>
+<body>
+<%- include('partials/header') %>
+<%- include('partials/ticker') %>
+
+<div class="container offer-detail">
+  <div class="offer-main">
+    <div class="meta-row">
+      <span class="badge r-<%= offer.rarity %>"><%= offer.rarity %></span>
+      <a class="muted" style="font-size:13px" href="/game/<%= game.id %>"><%= game.icon %> <%= game.name %> · <%= offer.category %></a>
+    </div>
+    <h1><%= offer.title %></h1>
+    <p class="desc"><%= offer.description %></p>
+  </div>
+
+  <div class="buy-box">
+    <div class="price"><%= offer.price %> ₽</div>
+    <div class="avail">В наличии: ×<%= offer.amount %></div>
+
+    <% if (offer.amount > 0) { %>
+      <form action="/offer/<%= offer.id %>/buy" method="POST">
+        <button class="btn btn-accent btn-block" type="submit">Купить сейчас</button>
+      </form>
+    <% } else { %>
+      <button class="btn btn-block" disabled>Лот распродан</button>
+    <% } %>
+
+    <div class="seller-block">
+      <div class="name"><span class="<%= offer.seller.online ? 'dot-online' : 'dot-offline' %>"></span> <%= offer.seller.username %></div>
+      <div class="stat"><%= offer.seller.deals %> завершённых сделок</div>
+      <div class="stat"><%= offer.seller.ratingPct %>% положительных отзывов</div>
+    </div>
+  </div>
+</div>
+
+<% if (related.length) { %>
+<div class="container section related-strip">
+  <div class="section-head"><h2>Похожие лоты</h2></div>
+  <div class="trend-grid">
+    <% related.forEach(function(o){ %>
+      <a class="rarity-card r-<%= o.rarity %>" href="/offer/<%= o.id %>">
+        <span class="cat"><%= o.category %></span>
+        <h4><%= o.title %></h4>
+        <span class="price"><%= o.price %> ₽</span>
+        <span class="seller-row">
+          <span class="<%= o.seller.online ? 'dot-online' : 'dot-offline' %>"></span>
+          <%= o.seller.username %>
+        </span>
+      </a>
+    <% }) %>
+  </div>
+</div>
+<% } %>
+
+<%- include('partials/footer') %>
+</body>
+</html>

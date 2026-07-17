@@ -1,0 +1,2382 @@
+[
+  {
+    "id": 1,
+    "gameId": "cs2",
+    "category": "Скины",
+    "title": "Набор скинов 7 шт, StatTrak",
+    "description": "Продажа: набор скинов 7 шт, stattrak. Игра: Counter-Strike 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 20 дней.",
+    "price": 9880,
+    "currency": "₽",
+    "amount": 2,
+    "rarity": "legendary",
+    "seller": {
+      "username": "NightSeller",
+      "deals": 87,
+      "ratingPct": 93,
+      "online": false
+    }
+  },
+  {
+    "id": 2,
+    "gameId": "cs2",
+    "category": "Скины",
+    "title": "Редкий скин коллекции 5",
+    "description": "Продажа: редкий скин коллекции 5. Игра: Counter-Strike 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 11 дней.",
+    "price": 11300,
+    "currency": "₽",
+    "amount": 22,
+    "rarity": "legendary",
+    "seller": {
+      "username": "QuickLoot",
+      "deals": 44,
+      "ratingPct": 89,
+      "online": true
+    }
+  },
+  {
+    "id": 3,
+    "gameId": "cs2",
+    "category": "Скины",
+    "title": "Скин-кейс x1 без наклеек",
+    "description": "Продажа: скин-кейс x1 без наклеек. Игра: Counter-Strike 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 8 дней.",
+    "price": 13350,
+    "currency": "₽",
+    "amount": 7,
+    "rarity": "legendary",
+    "seller": {
+      "username": "PixelBazaar",
+      "deals": 3021,
+      "ratingPct": 100,
+      "online": true
+    }
+  },
+  {
+    "id": 4,
+    "gameId": "cs2",
+    "category": "Скины",
+    "title": "Редкий скин коллекции 4",
+    "description": "Продажа: редкий скин коллекции 4. Игра: Counter-Strike 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 21 дней.",
+    "price": 11110,
+    "currency": "₽",
+    "amount": 4,
+    "rarity": "legendary",
+    "seller": {
+      "username": "ShadowTrade",
+      "deals": 1284,
+      "ratingPct": 99,
+      "online": true
+    }
+  },
+  {
+    "id": 5,
+    "gameId": "cs2",
+    "category": "Скины",
+    "title": "Скин-кейс x4 без наклеек",
+    "description": "Продажа: скин-кейс x4 без наклеек. Игра: Counter-Strike 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 19 дней.",
+    "price": 3630,
+    "currency": "₽",
+    "amount": 5,
+    "rarity": "epic",
+    "seller": {
+      "username": "NightSeller",
+      "deals": 87,
+      "ratingPct": 93,
+      "online": true
+    }
+  },
+  {
+    "id": 6,
+    "gameId": "cs2",
+    "category": "Аккаунты",
+    "title": "Аккаунт с редкими предметами, 9+ часов",
+    "description": "Продажа: аккаунт с редкими предметами, 9+ часов. Игра: Counter-Strike 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 28 дней.",
+    "price": 160,
+    "currency": "₽",
+    "amount": 36,
+    "rarity": "common",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": true
+    }
+  },
+  {
+    "id": 7,
+    "gameId": "cs2",
+    "category": "Аккаунты",
+    "title": "Аккаунт 3 lvl, полный доступ, почта в комплекте",
+    "description": "Продажа: аккаунт 3 lvl, полный доступ, почта в комплекте. Игра: Counter-Strike 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 11 дней.",
+    "price": 6810,
+    "currency": "₽",
+    "amount": 31,
+    "rarity": "legendary",
+    "seller": {
+      "username": "CryptKeeper",
+      "deals": 356,
+      "ratingPct": 96,
+      "online": false
+    }
+  },
+  {
+    "id": 8,
+    "gameId": "cs2",
+    "category": "Аккаунты",
+    "title": "Аккаунт с редкими предметами, 8+ часов",
+    "description": "Продажа: аккаунт с редкими предметами, 8+ часов. Игра: Counter-Strike 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 27 дней.",
+    "price": 130,
+    "currency": "₽",
+    "amount": 15,
+    "rarity": "common",
+    "seller": {
+      "username": "PixelBazaar",
+      "deals": 3021,
+      "ratingPct": 100,
+      "online": true
+    }
+  },
+  {
+    "id": 9,
+    "gameId": "cs2",
+    "category": "Аккаунты",
+    "title": "Аккаунт с редкими предметами, 5+ часов",
+    "description": "Продажа: аккаунт с редкими предметами, 5+ часов. Игра: Counter-Strike 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 13 дней.",
+    "price": 3460,
+    "currency": "₽",
+    "amount": 34,
+    "rarity": "epic",
+    "seller": {
+      "username": "SunriseGoods",
+      "deals": 128,
+      "ratingPct": 94,
+      "online": true
+    }
+  },
+  {
+    "id": 10,
+    "gameId": "cs2",
+    "category": "Буст ранга",
+    "title": "Буст ранга до Global Elite, 8 побед",
+    "description": "Продажа: буст ранга до global elite, 8 побед. Игра: Counter-Strike 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 3 дней.",
+    "price": 200,
+    "currency": "₽",
+    "amount": 18,
+    "rarity": "common",
+    "seller": {
+      "username": "QuickLoot",
+      "deals": 44,
+      "ratingPct": 89,
+      "online": false
+    }
+  },
+  {
+    "id": 11,
+    "gameId": "cs2",
+    "category": "Буст ранга",
+    "title": "Буст MMR +400",
+    "description": "Продажа: буст mmr +400. Игра: Counter-Strike 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 29 дней.",
+    "price": 1890,
+    "currency": "₽",
+    "amount": 40,
+    "rarity": "epic",
+    "seller": {
+      "username": "PixelBazaar",
+      "deals": 3021,
+      "ratingPct": 100,
+      "online": true
+    }
+  },
+  {
+    "id": 12,
+    "gameId": "cs2",
+    "category": "Буст ранга",
+    "title": "Прокачка ранга, 8 игр в команде",
+    "description": "Продажа: прокачка ранга, 8 игр в команде. Игра: Counter-Strike 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 14 дней.",
+    "price": 3690,
+    "currency": "₽",
+    "amount": 36,
+    "rarity": "epic",
+    "seller": {
+      "username": "NightSeller",
+      "deals": 87,
+      "ratingPct": 93,
+      "online": true
+    }
+  },
+  {
+    "id": 13,
+    "gameId": "cs2",
+    "category": "Буст ранга",
+    "title": "Буст ранга до Global Elite, 8 побед",
+    "description": "Продажа: буст ранга до global elite, 8 побед. Игра: Counter-Strike 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 14 дней.",
+    "price": 460,
+    "currency": "₽",
+    "amount": 11,
+    "rarity": "rare",
+    "seller": {
+      "username": "PixelBazaar",
+      "deals": 3021,
+      "ratingPct": 100,
+      "online": false
+    }
+  },
+  {
+    "id": 14,
+    "gameId": "cs2",
+    "category": "Буст ранга",
+    "title": "Буст MMR +600",
+    "description": "Продажа: буст mmr +600. Игра: Counter-Strike 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 12 дней.",
+    "price": 1750,
+    "currency": "₽",
+    "amount": 1,
+    "rarity": "epic",
+    "seller": {
+      "username": "SunriseGoods",
+      "deals": 128,
+      "ratingPct": 94,
+      "online": true
+    }
+  },
+  {
+    "id": 15,
+    "gameId": "dota2",
+    "category": "Предметы",
+    "title": "Арканы и редкие предметы x3",
+    "description": "Продажа: арканы и редкие предметы x3. Игра: Dota 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 10 дней.",
+    "price": 2330,
+    "currency": "₽",
+    "amount": 2,
+    "rarity": "epic",
+    "seller": {
+      "username": "CryptKeeper",
+      "deals": 356,
+      "ratingPct": 96,
+      "online": true
+    }
+  },
+  {
+    "id": 16,
+    "gameId": "dota2",
+    "category": "Предметы",
+    "title": "Инвентарь с 4 предметами",
+    "description": "Продажа: инвентарь с 4 предметами. Игра: Dota 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 10 дней.",
+    "price": 200,
+    "currency": "₽",
+    "amount": 29,
+    "rarity": "common",
+    "seller": {
+      "username": "VeteranDealer",
+      "deals": 6210,
+      "ratingPct": 100,
+      "online": false
+    }
+  },
+  {
+    "id": 17,
+    "gameId": "dota2",
+    "category": "Предметы",
+    "title": "Инвентарь с 8 предметами",
+    "description": "Продажа: инвентарь с 8 предметами. Игра: Dota 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 16 дней.",
+    "price": 1800,
+    "currency": "₽",
+    "amount": 20,
+    "rarity": "epic",
+    "seller": {
+      "username": "QuickLoot",
+      "deals": 44,
+      "ratingPct": 89,
+      "online": true
+    }
+  },
+  {
+    "id": 18,
+    "gameId": "dota2",
+    "category": "Предметы",
+    "title": "Арканы и редкие предметы x3",
+    "description": "Продажа: арканы и редкие предметы x3. Игра: Dota 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 11 дней.",
+    "price": 140,
+    "currency": "₽",
+    "amount": 32,
+    "rarity": "common",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": true
+    }
+  },
+  {
+    "id": 19,
+    "gameId": "dota2",
+    "category": "Аккаунты",
+    "title": "Аккаунт 7 lvl, полный доступ, почта в комплекте",
+    "description": "Продажа: аккаунт 7 lvl, полный доступ, почта в комплекте. Игра: Dota 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 1 дней.",
+    "price": 5290,
+    "currency": "₽",
+    "amount": 34,
+    "rarity": "legendary",
+    "seller": {
+      "username": "VeteranDealer",
+      "deals": 6210,
+      "ratingPct": 100,
+      "online": true
+    }
+  },
+  {
+    "id": 20,
+    "gameId": "dota2",
+    "category": "Аккаунты",
+    "title": "Аккаунт 5 lvl, полный доступ, почта в комплекте",
+    "description": "Продажа: аккаунт 5 lvl, полный доступ, почта в комплекте. Игра: Dota 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 7 дней.",
+    "price": 2130,
+    "currency": "₽",
+    "amount": 38,
+    "rarity": "epic",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": true
+    }
+  },
+  {
+    "id": 21,
+    "gameId": "dota2",
+    "category": "Аккаунты",
+    "title": "Аккаунт 4 lvl, полный доступ, почта в комплекте",
+    "description": "Продажа: аккаунт 4 lvl, полный доступ, почта в комплекте. Игра: Dota 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 17 дней.",
+    "price": 200,
+    "currency": "₽",
+    "amount": 7,
+    "rarity": "common",
+    "seller": {
+      "username": "FrostMarket",
+      "deals": 1509,
+      "ratingPct": 99,
+      "online": false
+    }
+  },
+  {
+    "id": 22,
+    "gameId": "dota2",
+    "category": "Буст MMR",
+    "title": "Буст MMR на 100 очков",
+    "description": "Продажа: буст mmr на 100 очков. Игра: Dota 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 21 дней.",
+    "price": 520,
+    "currency": "₽",
+    "amount": 13,
+    "rarity": "rare",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": false
+    }
+  },
+  {
+    "id": 23,
+    "gameId": "dota2",
+    "category": "Буст MMR",
+    "title": "Буст MMR на 600 очков",
+    "description": "Продажа: буст mmr на 600 очков. Игра: Dota 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 6 дней.",
+    "price": 1880,
+    "currency": "₽",
+    "amount": 3,
+    "rarity": "epic",
+    "seller": {
+      "username": "VeteranDealer",
+      "deals": 6210,
+      "ratingPct": 100,
+      "online": true
+    }
+  },
+  {
+    "id": 24,
+    "gameId": "dota2",
+    "category": "Буст MMR",
+    "title": "Буст MMR на 200 очков",
+    "description": "Продажа: буст mmr на 200 очков. Игра: Dota 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 16 дней.",
+    "price": 3400,
+    "currency": "₽",
+    "amount": 18,
+    "rarity": "epic",
+    "seller": {
+      "username": "QuickLoot",
+      "deals": 44,
+      "ratingPct": 89,
+      "online": false
+    }
+  },
+  {
+    "id": 25,
+    "gameId": "genshin",
+    "category": "Аккаунты",
+    "title": "Старый аккаунт, 8 игр в библиотеке",
+    "description": "Продажа: старый аккаунт, 8 игр в библиотеке. Игра: Genshin Impact. Быстрая передача после оплаты, поддержка 24/7, гарантия 21 дней.",
+    "price": 2820,
+    "currency": "₽",
+    "amount": 33,
+    "rarity": "epic",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": true
+    }
+  },
+  {
+    "id": 26,
+    "gameId": "genshin",
+    "category": "Аккаунты",
+    "title": "Аккаунт 8 lvl, полный доступ, почта в комплекте",
+    "description": "Продажа: аккаунт 8 lvl, полный доступ, почта в комплекте. Игра: Genshin Impact. Быстрая передача после оплаты, поддержка 24/7, гарантия 14 дней.",
+    "price": 140,
+    "currency": "₽",
+    "amount": 15,
+    "rarity": "common",
+    "seller": {
+      "username": "NightSeller",
+      "deals": 87,
+      "ratingPct": 93,
+      "online": true
+    }
+  },
+  {
+    "id": 27,
+    "gameId": "genshin",
+    "category": "Аккаунты",
+    "title": "Старый аккаунт, 6 игр в библиотеке",
+    "description": "Продажа: старый аккаунт, 6 игр в библиотеке. Игра: Genshin Impact. Быстрая передача после оплаты, поддержка 24/7, гарантия 2 дней.",
+    "price": 7020,
+    "currency": "₽",
+    "amount": 3,
+    "rarity": "legendary",
+    "seller": {
+      "username": "RaidBoss_Shop",
+      "deals": 219,
+      "ratingPct": 98,
+      "online": true
+    }
+  },
+  {
+    "id": 28,
+    "gameId": "genshin",
+    "category": "Примогемы",
+    "title": "500 примогемов моментально",
+    "description": "Продажа: 500 примогемов моментально. Игра: Genshin Impact. Быстрая передача после оплаты, поддержка 24/7, гарантия 24 дней.",
+    "price": 260,
+    "currency": "₽",
+    "amount": 15,
+    "rarity": "common",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": true
+    }
+  },
+  {
+    "id": 29,
+    "gameId": "genshin",
+    "category": "Примогемы",
+    "title": "800 примогемов моментально",
+    "description": "Продажа: 800 примогемов моментально. Игра: Genshin Impact. Быстрая передача после оплаты, поддержка 24/7, гарантия 3 дней.",
+    "price": 130,
+    "currency": "₽",
+    "amount": 6,
+    "rarity": "common",
+    "seller": {
+      "username": "NightSeller",
+      "deals": 87,
+      "ratingPct": 93,
+      "online": true
+    }
+  },
+  {
+    "id": 30,
+    "gameId": "genshin",
+    "category": "Примогемы",
+    "title": "700 примогемов моментально",
+    "description": "Продажа: 700 примогемов моментально. Игра: Genshin Impact. Быстрая передача после оплаты, поддержка 24/7, гарантия 13 дней.",
+    "price": 2090,
+    "currency": "₽",
+    "amount": 1,
+    "rarity": "epic",
+    "seller": {
+      "username": "PixelBazaar",
+      "deals": 3021,
+      "ratingPct": 100,
+      "online": true
+    }
+  },
+  {
+    "id": 31,
+    "gameId": "genshin",
+    "category": "Примогемы",
+    "title": "500 примогемов моментально",
+    "description": "Продажа: 500 примогемов моментально. Игра: Genshin Impact. Быстрая передача после оплаты, поддержка 24/7, гарантия 20 дней.",
+    "price": 690,
+    "currency": "₽",
+    "amount": 30,
+    "rarity": "rare",
+    "seller": {
+      "username": "CryptKeeper",
+      "deals": 356,
+      "ratingPct": 96,
+      "online": false
+    }
+  },
+  {
+    "id": 32,
+    "gameId": "genshin",
+    "category": "Прокачка",
+    "title": "Прокачка приключений до 3 ранга",
+    "description": "Продажа: прокачка приключений до 3 ранга. Игра: Genshin Impact. Быстрая передача после оплаты, поддержка 24/7, гарантия 28 дней.",
+    "price": 2190,
+    "currency": "₽",
+    "amount": 31,
+    "rarity": "epic",
+    "seller": {
+      "username": "NightSeller",
+      "deals": 87,
+      "ratingPct": 93,
+      "online": false
+    }
+  },
+  {
+    "id": 33,
+    "gameId": "genshin",
+    "category": "Прокачка",
+    "title": "Прохождение подземелий x3",
+    "description": "Продажа: прохождение подземелий x3. Игра: Genshin Impact. Быстрая передача после оплаты, поддержка 24/7, гарантия 2 дней.",
+    "price": 150,
+    "currency": "₽",
+    "amount": 43,
+    "rarity": "common",
+    "seller": {
+      "username": "RaidBoss_Shop",
+      "deals": 219,
+      "ratingPct": 98,
+      "online": false
+    }
+  },
+  {
+    "id": 34,
+    "gameId": "genshin",
+    "category": "Прокачка",
+    "title": "Прокачка приключений до 4 ранга",
+    "description": "Продажа: прокачка приключений до 4 ранга. Игра: Genshin Impact. Быстрая передача после оплаты, поддержка 24/7, гарантия 27 дней.",
+    "price": 160,
+    "currency": "₽",
+    "amount": 23,
+    "rarity": "common",
+    "seller": {
+      "username": "QuickLoot",
+      "deals": 44,
+      "ratingPct": 89,
+      "online": false
+    }
+  },
+  {
+    "id": 35,
+    "gameId": "genshin",
+    "category": "Прокачка",
+    "title": "Прокачка приключений до 5 ранга",
+    "description": "Продажа: прокачка приключений до 5 ранга. Игра: Genshin Impact. Быстрая передача после оплаты, поддержка 24/7, гарантия 12 дней.",
+    "price": 150,
+    "currency": "₽",
+    "amount": 20,
+    "rarity": "common",
+    "seller": {
+      "username": "SunriseGoods",
+      "deals": 128,
+      "ratingPct": 94,
+      "online": false
+    }
+  },
+  {
+    "id": 36,
+    "gameId": "valorant",
+    "category": "Аккаунты",
+    "title": "Аккаунт 3 lvl, полный доступ, почта в комплекте",
+    "description": "Продажа: аккаунт 3 lvl, полный доступ, почта в комплекте. Игра: Valorant. Быстрая передача после оплаты, поддержка 24/7, гарантия 28 дней.",
+    "price": 120,
+    "currency": "₽",
+    "amount": 17,
+    "rarity": "common",
+    "seller": {
+      "username": "CryptKeeper",
+      "deals": 356,
+      "ratingPct": 96,
+      "online": true
+    }
+  },
+  {
+    "id": 37,
+    "gameId": "valorant",
+    "category": "Аккаунты",
+    "title": "Аккаунт 7 lvl, полный доступ, почта в комплекте",
+    "description": "Продажа: аккаунт 7 lvl, полный доступ, почта в комплекте. Игра: Valorant. Быстрая передача после оплаты, поддержка 24/7, гарантия 17 дней.",
+    "price": 7020,
+    "currency": "₽",
+    "amount": 10,
+    "rarity": "legendary",
+    "seller": {
+      "username": "SunriseGoods",
+      "deals": 128,
+      "ratingPct": 94,
+      "online": false
+    }
+  },
+  {
+    "id": 38,
+    "gameId": "valorant",
+    "category": "Аккаунты",
+    "title": "Аккаунт 8 lvl, полный доступ, почта в комплекте",
+    "description": "Продажа: аккаунт 8 lvl, полный доступ, почта в комплекте. Игра: Valorant. Быстрая передача после оплаты, поддержка 24/7, гарантия 29 дней.",
+    "price": 8880,
+    "currency": "₽",
+    "amount": 18,
+    "rarity": "legendary",
+    "seller": {
+      "username": "NightSeller",
+      "deals": 87,
+      "ratingPct": 93,
+      "online": false
+    }
+  },
+  {
+    "id": 39,
+    "gameId": "valorant",
+    "category": "Аккаунты",
+    "title": "Старый аккаунт, 1 игр в библиотеке",
+    "description": "Продажа: старый аккаунт, 1 игр в библиотеке. Игра: Valorant. Быстрая передача после оплаты, поддержка 24/7, гарантия 2 дней.",
+    "price": 730,
+    "currency": "₽",
+    "amount": 33,
+    "rarity": "rare",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": true
+    }
+  },
+  {
+    "id": 40,
+    "gameId": "valorant",
+    "category": "Скины",
+    "title": "Скин-кейс x2 без наклеек",
+    "description": "Продажа: скин-кейс x2 без наклеек. Игра: Valorant. Быстрая передача после оплаты, поддержка 24/7, гарантия 21 дней.",
+    "price": 140,
+    "currency": "₽",
+    "amount": 2,
+    "rarity": "common",
+    "seller": {
+      "username": "FrostMarket",
+      "deals": 1509,
+      "ratingPct": 99,
+      "online": false
+    }
+  },
+  {
+    "id": 41,
+    "gameId": "valorant",
+    "category": "Скины",
+    "title": "Скин-кейс x1 без наклеек",
+    "description": "Продажа: скин-кейс x1 без наклеек. Игра: Valorant. Быстрая передача после оплаты, поддержка 24/7, гарантия 27 дней.",
+    "price": 1610,
+    "currency": "₽",
+    "amount": 33,
+    "rarity": "epic",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": false
+    }
+  },
+  {
+    "id": 42,
+    "gameId": "valorant",
+    "category": "Скины",
+    "title": "Скин-кейс x5 без наклеек",
+    "description": "Продажа: скин-кейс x5 без наклеек. Игра: Valorant. Быстрая передача после оплаты, поддержка 24/7, гарантия 10 дней.",
+    "price": 880,
+    "currency": "₽",
+    "amount": 35,
+    "rarity": "rare",
+    "seller": {
+      "username": "RaidBoss_Shop",
+      "deals": 219,
+      "ratingPct": 98,
+      "online": true
+    }
+  },
+  {
+    "id": 43,
+    "gameId": "valorant",
+    "category": "Скины",
+    "title": "Набор скинов 4 шт, StatTrak",
+    "description": "Продажа: набор скинов 4 шт, stattrak. Игра: Valorant. Быстрая передача после оплаты, поддержка 24/7, гарантия 4 дней.",
+    "price": 13490,
+    "currency": "₽",
+    "amount": 4,
+    "rarity": "legendary",
+    "seller": {
+      "username": "QuickLoot",
+      "deals": 44,
+      "ratingPct": 89,
+      "online": true
+    }
+  },
+  {
+    "id": 44,
+    "gameId": "valorant",
+    "category": "Скины",
+    "title": "Набор скинов 6 шт, StatTrak",
+    "description": "Продажа: набор скинов 6 шт, stattrak. Игра: Valorant. Быстрая передача после оплаты, поддержка 24/7, гарантия 11 дней.",
+    "price": 910,
+    "currency": "₽",
+    "amount": 33,
+    "rarity": "rare",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": true
+    }
+  },
+  {
+    "id": 45,
+    "gameId": "valorant",
+    "category": "Буст ранга",
+    "title": "Буст MMR +900",
+    "description": "Продажа: буст mmr +900. Игра: Valorant. Быстрая передача после оплаты, поддержка 24/7, гарантия 8 дней.",
+    "price": 570,
+    "currency": "₽",
+    "amount": 5,
+    "rarity": "rare",
+    "seller": {
+      "username": "FrostMarket",
+      "deals": 1509,
+      "ratingPct": 99,
+      "online": false
+    }
+  },
+  {
+    "id": 46,
+    "gameId": "valorant",
+    "category": "Буст ранга",
+    "title": "Буст MMR +600",
+    "description": "Продажа: буст mmr +600. Игра: Valorant. Быстрая передача после оплаты, поддержка 24/7, гарантия 4 дней.",
+    "price": 2990,
+    "currency": "₽",
+    "amount": 26,
+    "rarity": "epic",
+    "seller": {
+      "username": "PixelBazaar",
+      "deals": 3021,
+      "ratingPct": 100,
+      "online": true
+    }
+  },
+  {
+    "id": 47,
+    "gameId": "valorant",
+    "category": "Буст ранга",
+    "title": "Буст ранга до Global Elite, 1 побед",
+    "description": "Продажа: буст ранга до global elite, 1 побед. Игра: Valorant. Быстрая передача после оплаты, поддержка 24/7, гарантия 4 дней.",
+    "price": 240,
+    "currency": "₽",
+    "amount": 42,
+    "rarity": "common",
+    "seller": {
+      "username": "NightSeller",
+      "deals": 87,
+      "ratingPct": 93,
+      "online": true
+    }
+  },
+  {
+    "id": 48,
+    "gameId": "gta5",
+    "category": "Игровая валюта",
+    "title": "600к игровой валюты, без банов",
+    "description": "Продажа: 600к игровой валюты, без банов. Игра: GTA V Online. Быстрая передача после оплаты, поддержка 24/7, гарантия 3 дней.",
+    "price": 470,
+    "currency": "₽",
+    "amount": 32,
+    "rarity": "rare",
+    "seller": {
+      "username": "SunriseGoods",
+      "deals": 128,
+      "ratingPct": 94,
+      "online": true
+    }
+  },
+  {
+    "id": 49,
+    "gameId": "gta5",
+    "category": "Игровая валюта",
+    "title": "400к игровой валюты, без банов",
+    "description": "Продажа: 400к игровой валюты, без банов. Игра: GTA V Online. Быстрая передача после оплаты, поддержка 24/7, гарантия 5 дней.",
+    "price": 8120,
+    "currency": "₽",
+    "amount": 11,
+    "rarity": "legendary",
+    "seller": {
+      "username": "PixelBazaar",
+      "deals": 3021,
+      "ratingPct": 100,
+      "online": false
+    }
+  },
+  {
+    "id": 50,
+    "gameId": "gta5",
+    "category": "Игровая валюта",
+    "title": "600к игровой валюты, без банов",
+    "description": "Продажа: 600к игровой валюты, без банов. Игра: GTA V Online. Быстрая передача после оплаты, поддержка 24/7, гарантия 9 дней.",
+    "price": 10200,
+    "currency": "₽",
+    "amount": 44,
+    "rarity": "legendary",
+    "seller": {
+      "username": "SunriseGoods",
+      "deals": 128,
+      "ratingPct": 94,
+      "online": false
+    }
+  },
+  {
+    "id": 51,
+    "gameId": "gta5",
+    "category": "Аккаунты",
+    "title": "Аккаунт 9 lvl, полный доступ, почта в комплекте",
+    "description": "Продажа: аккаунт 9 lvl, полный доступ, почта в комплекте. Игра: GTA V Online. Быстрая передача после оплаты, поддержка 24/7, гарантия 23 дней.",
+    "price": 3450,
+    "currency": "₽",
+    "amount": 16,
+    "rarity": "epic",
+    "seller": {
+      "username": "CryptKeeper",
+      "deals": 356,
+      "ratingPct": 96,
+      "online": true
+    }
+  },
+  {
+    "id": 52,
+    "gameId": "gta5",
+    "category": "Аккаунты",
+    "title": "Старый аккаунт, 8 игр в библиотеке",
+    "description": "Продажа: старый аккаунт, 8 игр в библиотеке. Игра: GTA V Online. Быстрая передача после оплаты, поддержка 24/7, гарантия 3 дней.",
+    "price": 880,
+    "currency": "₽",
+    "amount": 3,
+    "rarity": "rare",
+    "seller": {
+      "username": "VeteranDealer",
+      "deals": 6210,
+      "ratingPct": 100,
+      "online": true
+    }
+  },
+  {
+    "id": 53,
+    "gameId": "gta5",
+    "category": "Аккаунты",
+    "title": "Старый аккаунт, 5 игр в библиотеке",
+    "description": "Продажа: старый аккаунт, 5 игр в библиотеке. Игра: GTA V Online. Быстрая передача после оплаты, поддержка 24/7, гарантия 26 дней.",
+    "price": 2710,
+    "currency": "₽",
+    "amount": 1,
+    "rarity": "epic",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": true
+    }
+  },
+  {
+    "id": 54,
+    "gameId": "gta5",
+    "category": "Прокачка",
+    "title": "Прохождение подземелий x9",
+    "description": "Продажа: прохождение подземелий x9. Игра: GTA V Online. Быстрая передача после оплаты, поддержка 24/7, гарантия 28 дней.",
+    "price": 220,
+    "currency": "₽",
+    "amount": 6,
+    "rarity": "common",
+    "seller": {
+      "username": "RaidBoss_Shop",
+      "deals": 219,
+      "ratingPct": 98,
+      "online": true
+    }
+  },
+  {
+    "id": 55,
+    "gameId": "gta5",
+    "category": "Прокачка",
+    "title": "Прохождение подземелий x6",
+    "description": "Продажа: прохождение подземелий x6. Игра: GTA V Online. Быстрая передача после оплаты, поддержка 24/7, гарантия 20 дней.",
+    "price": 110,
+    "currency": "₽",
+    "amount": 11,
+    "rarity": "common",
+    "seller": {
+      "username": "SunriseGoods",
+      "deals": 128,
+      "ratingPct": 94,
+      "online": false
+    }
+  },
+  {
+    "id": 56,
+    "gameId": "gta5",
+    "category": "Прокачка",
+    "title": "Прокачка приключений до 2 ранга",
+    "description": "Продажа: прокачка приключений до 2 ранга. Игра: GTA V Online. Быстрая передача после оплаты, поддержка 24/7, гарантия 8 дней.",
+    "price": 8130,
+    "currency": "₽",
+    "amount": 17,
+    "rarity": "legendary",
+    "seller": {
+      "username": "PixelBazaar",
+      "deals": 3021,
+      "ratingPct": 100,
+      "online": true
+    }
+  },
+  {
+    "id": 57,
+    "gameId": "gta5",
+    "category": "Прокачка",
+    "title": "Прохождение подземелий x8",
+    "description": "Продажа: прохождение подземелий x8. Игра: GTA V Online. Быстрая передача после оплаты, поддержка 24/7, гарантия 13 дней.",
+    "price": 150,
+    "currency": "₽",
+    "amount": 25,
+    "rarity": "common",
+    "seller": {
+      "username": "CryptKeeper",
+      "deals": 356,
+      "ratingPct": 96,
+      "online": true
+    }
+  },
+  {
+    "id": 58,
+    "gameId": "wow",
+    "category": "Голда",
+    "title": "400 голды, быстрая доставка",
+    "description": "Продажа: 400 голды, быстрая доставка. Игра: World of Warcraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 14 дней.",
+    "price": 120,
+    "currency": "₽",
+    "amount": 2,
+    "rarity": "common",
+    "seller": {
+      "username": "CryptKeeper",
+      "deals": 356,
+      "ratingPct": 96,
+      "online": true
+    }
+  },
+  {
+    "id": 59,
+    "gameId": "wow",
+    "category": "Голда",
+    "title": "Голд-фарм 8к за сутки",
+    "description": "Продажа: голд-фарм 8к за сутки. Игра: World of Warcraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 1 дней.",
+    "price": 270,
+    "currency": "₽",
+    "amount": 14,
+    "rarity": "common",
+    "seller": {
+      "username": "PixelBazaar",
+      "deals": 3021,
+      "ratingPct": 100,
+      "online": false
+    }
+  },
+  {
+    "id": 60,
+    "gameId": "wow",
+    "category": "Голда",
+    "title": "200 голды, быстрая доставка",
+    "description": "Продажа: 200 голды, быстрая доставка. Игра: World of Warcraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 22 дней.",
+    "price": 680,
+    "currency": "₽",
+    "amount": 3,
+    "rarity": "rare",
+    "seller": {
+      "username": "FrostMarket",
+      "deals": 1509,
+      "ratingPct": 99,
+      "online": true
+    }
+  },
+  {
+    "id": 61,
+    "gameId": "wow",
+    "category": "Голда",
+    "title": "Голд-фарм 9к за сутки",
+    "description": "Продажа: голд-фарм 9к за сутки. Игра: World of Warcraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 17 дней.",
+    "price": 630,
+    "currency": "₽",
+    "amount": 21,
+    "rarity": "rare",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": false
+    }
+  },
+  {
+    "id": 62,
+    "gameId": "wow",
+    "category": "Аккаунты",
+    "title": "Старый аккаунт, 3 игр в библиотеке",
+    "description": "Продажа: старый аккаунт, 3 игр в библиотеке. Игра: World of Warcraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 28 дней.",
+    "price": 3240,
+    "currency": "₽",
+    "amount": 40,
+    "rarity": "epic",
+    "seller": {
+      "username": "VeteranDealer",
+      "deals": 6210,
+      "ratingPct": 100,
+      "online": false
+    }
+  },
+  {
+    "id": 63,
+    "gameId": "wow",
+    "category": "Аккаунты",
+    "title": "Аккаунт с редкими предметами, 7+ часов",
+    "description": "Продажа: аккаунт с редкими предметами, 7+ часов. Игра: World of Warcraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 25 дней.",
+    "price": 560,
+    "currency": "₽",
+    "amount": 10,
+    "rarity": "rare",
+    "seller": {
+      "username": "FrostMarket",
+      "deals": 1509,
+      "ratingPct": 99,
+      "online": true
+    }
+  },
+  {
+    "id": 64,
+    "gameId": "wow",
+    "category": "Аккаунты",
+    "title": "Аккаунт с редкими предметами, 1+ часов",
+    "description": "Продажа: аккаунт с редкими предметами, 1+ часов. Игра: World of Warcraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 27 дней.",
+    "price": 2310,
+    "currency": "₽",
+    "amount": 7,
+    "rarity": "epic",
+    "seller": {
+      "username": "RaidBoss_Shop",
+      "deals": 219,
+      "ratingPct": 98,
+      "online": false
+    }
+  },
+  {
+    "id": 65,
+    "gameId": "wow",
+    "category": "Буст рейтинга",
+    "title": "Прохождение рейдов на 6 персонажах",
+    "description": "Продажа: прохождение рейдов на 6 персонажах. Игра: World of Warcraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 21 дней.",
+    "price": 1020,
+    "currency": "₽",
+    "amount": 26,
+    "rarity": "rare",
+    "seller": {
+      "username": "QuickLoot",
+      "deals": 44,
+      "ratingPct": 89,
+      "online": false
+    }
+  },
+  {
+    "id": 66,
+    "gameId": "wow",
+    "category": "Буст рейтинга",
+    "title": "Буст рейтинга PvP до 700",
+    "description": "Продажа: буст рейтинга pvp до 700. Игра: World of Warcraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 4 дней.",
+    "price": 11420,
+    "currency": "₽",
+    "amount": 39,
+    "rarity": "legendary",
+    "seller": {
+      "username": "ShadowTrade",
+      "deals": 1284,
+      "ratingPct": 99,
+      "online": false
+    }
+  },
+  {
+    "id": 67,
+    "gameId": "wow",
+    "category": "Буст рейтинга",
+    "title": "Прохождение рейдов на 4 персонажах",
+    "description": "Продажа: прохождение рейдов на 4 персонажах. Игра: World of Warcraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 29 дней.",
+    "price": 460,
+    "currency": "₽",
+    "amount": 22,
+    "rarity": "rare",
+    "seller": {
+      "username": "FrostMarket",
+      "deals": 1509,
+      "ratingPct": 99,
+      "online": false
+    }
+  },
+  {
+    "id": 68,
+    "gameId": "wow",
+    "category": "Буст рейтинга",
+    "title": "Буст рейтинга PvP до 800",
+    "description": "Продажа: буст рейтинга pvp до 800. Игра: World of Warcraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 24 дней.",
+    "price": 11940,
+    "currency": "₽",
+    "amount": 38,
+    "rarity": "legendary",
+    "seller": {
+      "username": "FrostMarket",
+      "deals": 1509,
+      "ratingPct": 99,
+      "online": true
+    }
+  },
+  {
+    "id": 69,
+    "gameId": "fortnite",
+    "category": "Аккаунты",
+    "title": "Старый аккаунт, 1 игр в библиотеке",
+    "description": "Продажа: старый аккаунт, 1 игр в библиотеке. Игра: Fortnite. Быстрая передача после оплаты, поддержка 24/7, гарантия 16 дней.",
+    "price": 3230,
+    "currency": "₽",
+    "amount": 42,
+    "rarity": "epic",
+    "seller": {
+      "username": "FrostMarket",
+      "deals": 1509,
+      "ratingPct": 99,
+      "online": false
+    }
+  },
+  {
+    "id": 70,
+    "gameId": "fortnite",
+    "category": "Аккаунты",
+    "title": "Аккаунт с редкими предметами, 8+ часов",
+    "description": "Продажа: аккаунт с редкими предметами, 8+ часов. Игра: Fortnite. Быстрая передача после оплаты, поддержка 24/7, гарантия 5 дней.",
+    "price": 3070,
+    "currency": "₽",
+    "amount": 19,
+    "rarity": "epic",
+    "seller": {
+      "username": "ShadowTrade",
+      "deals": 1284,
+      "ratingPct": 99,
+      "online": false
+    }
+  },
+  {
+    "id": 71,
+    "gameId": "fortnite",
+    "category": "Аккаунты",
+    "title": "Аккаунт 5 lvl, полный доступ, почта в комплекте",
+    "description": "Продажа: аккаунт 5 lvl, полный доступ, почта в комплекте. Игра: Fortnite. Быстрая передача после оплаты, поддержка 24/7, гарантия 4 дней.",
+    "price": 2170,
+    "currency": "₽",
+    "amount": 3,
+    "rarity": "epic",
+    "seller": {
+      "username": "VeteranDealer",
+      "deals": 6210,
+      "ratingPct": 100,
+      "online": true
+    }
+  },
+  {
+    "id": 72,
+    "gameId": "fortnite",
+    "category": "Аккаунты",
+    "title": "Старый аккаунт, 1 игр в библиотеке",
+    "description": "Продажа: старый аккаунт, 1 игр в библиотеке. Игра: Fortnite. Быстрая передача после оплаты, поддержка 24/7, гарантия 12 дней.",
+    "price": 6880,
+    "currency": "₽",
+    "amount": 32,
+    "rarity": "legendary",
+    "seller": {
+      "username": "FrostMarket",
+      "deals": 1509,
+      "ratingPct": 99,
+      "online": true
+    }
+  },
+  {
+    "id": 73,
+    "gameId": "fortnite",
+    "category": "В-баксы",
+    "title": "В-баксы + баттл-пасс сезона",
+    "description": "Продажа: в-баксы + баттл-пасс сезона. Игра: Fortnite. Быстрая передача после оплаты, поддержка 24/7, гарантия 12 дней.",
+    "price": 1840,
+    "currency": "₽",
+    "amount": 50,
+    "rarity": "epic",
+    "seller": {
+      "username": "SunriseGoods",
+      "deals": 128,
+      "ratingPct": 94,
+      "online": false
+    }
+  },
+  {
+    "id": 74,
+    "gameId": "fortnite",
+    "category": "В-баксы",
+    "title": "800 В-баксов, официально",
+    "description": "Продажа: 800 в-баксов, официально. Игра: Fortnite. Быстрая передача после оплаты, поддержка 24/7, гарантия 7 дней.",
+    "price": 2560,
+    "currency": "₽",
+    "amount": 28,
+    "rarity": "epic",
+    "seller": {
+      "username": "SunriseGoods",
+      "deals": 128,
+      "ratingPct": 94,
+      "online": false
+    }
+  },
+  {
+    "id": 75,
+    "gameId": "fortnite",
+    "category": "В-баксы",
+    "title": "900 В-баксов, официально",
+    "description": "Продажа: 900 в-баксов, официально. Игра: Fortnite. Быстрая передача после оплаты, поддержка 24/7, гарантия 23 дней.",
+    "price": 2410,
+    "currency": "₽",
+    "amount": 45,
+    "rarity": "epic",
+    "seller": {
+      "username": "QuickLoot",
+      "deals": 44,
+      "ratingPct": 89,
+      "online": false
+    }
+  },
+  {
+    "id": 76,
+    "gameId": "fortnite",
+    "category": "В-баксы",
+    "title": "100 В-баксов, официально",
+    "description": "Продажа: 100 в-баксов, официально. Игра: Fortnite. Быстрая передача после оплаты, поддержка 24/7, гарантия 30 дней.",
+    "price": 180,
+    "currency": "₽",
+    "amount": 18,
+    "rarity": "common",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": true
+    }
+  },
+  {
+    "id": 77,
+    "gameId": "fortnite",
+    "category": "В-баксы",
+    "title": "В-баксы + баттл-пасс сезона",
+    "description": "Продажа: в-баксы + баттл-пасс сезона. Игра: Fortnite. Быстрая передача после оплаты, поддержка 24/7, гарантия 1 дней.",
+    "price": 1880,
+    "currency": "₽",
+    "amount": 27,
+    "rarity": "epic",
+    "seller": {
+      "username": "RaidBoss_Shop",
+      "deals": 219,
+      "ratingPct": 98,
+      "online": true
+    }
+  },
+  {
+    "id": 78,
+    "gameId": "fortnite",
+    "category": "Скины",
+    "title": "Набор скинов 5 шт, StatTrak",
+    "description": "Продажа: набор скинов 5 шт, stattrak. Игра: Fortnite. Быстрая передача после оплаты, поддержка 24/7, гарантия 16 дней.",
+    "price": 3540,
+    "currency": "₽",
+    "amount": 47,
+    "rarity": "epic",
+    "seller": {
+      "username": "RaidBoss_Shop",
+      "deals": 219,
+      "ratingPct": 98,
+      "online": true
+    }
+  },
+  {
+    "id": 79,
+    "gameId": "fortnite",
+    "category": "Скины",
+    "title": "Редкий скин коллекции 3",
+    "description": "Продажа: редкий скин коллекции 3. Игра: Fortnite. Быстрая передача после оплаты, поддержка 24/7, гарантия 14 дней.",
+    "price": 2910,
+    "currency": "₽",
+    "amount": 16,
+    "rarity": "epic",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": false
+    }
+  },
+  {
+    "id": 80,
+    "gameId": "fortnite",
+    "category": "Скины",
+    "title": "Редкий скин коллекции 7",
+    "description": "Продажа: редкий скин коллекции 7. Игра: Fortnite. Быстрая передача после оплаты, поддержка 24/7, гарантия 6 дней.",
+    "price": 630,
+    "currency": "₽",
+    "amount": 38,
+    "rarity": "rare",
+    "seller": {
+      "username": "SunriseGoods",
+      "deals": 128,
+      "ratingPct": 94,
+      "online": false
+    }
+  },
+  {
+    "id": 81,
+    "gameId": "minecraft",
+    "category": "Аккаунты",
+    "title": "Старый аккаунт, 2 игр в библиотеке",
+    "description": "Продажа: старый аккаунт, 2 игр в библиотеке. Игра: Minecraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 26 дней.",
+    "price": 3750,
+    "currency": "₽",
+    "amount": 44,
+    "rarity": "epic",
+    "seller": {
+      "username": "QuickLoot",
+      "deals": 44,
+      "ratingPct": 89,
+      "online": true
+    }
+  },
+  {
+    "id": 82,
+    "gameId": "minecraft",
+    "category": "Аккаунты",
+    "title": "Аккаунт с редкими предметами, 6+ часов",
+    "description": "Продажа: аккаунт с редкими предметами, 6+ часов. Игра: Minecraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 5 дней.",
+    "price": 220,
+    "currency": "₽",
+    "amount": 15,
+    "rarity": "common",
+    "seller": {
+      "username": "NightSeller",
+      "deals": 87,
+      "ratingPct": 93,
+      "online": true
+    }
+  },
+  {
+    "id": 83,
+    "gameId": "minecraft",
+    "category": "Аккаунты",
+    "title": "Аккаунт 8 lvl, полный доступ, почта в комплекте",
+    "description": "Продажа: аккаунт 8 lvl, полный доступ, почта в комплекте. Игра: Minecraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 13 дней.",
+    "price": 1890,
+    "currency": "₽",
+    "amount": 31,
+    "rarity": "epic",
+    "seller": {
+      "username": "NightSeller",
+      "deals": 87,
+      "ratingPct": 93,
+      "online": true
+    }
+  },
+  {
+    "id": 84,
+    "gameId": "minecraft",
+    "category": "Донат серверов",
+    "title": "Донат-привилегия VIP на 3 мес",
+    "description": "Продажа: донат-привилегия vip на 3 мес. Игра: Minecraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 4 дней.",
+    "price": 10070,
+    "currency": "₽",
+    "amount": 15,
+    "rarity": "legendary",
+    "seller": {
+      "username": "VeteranDealer",
+      "deals": 6210,
+      "ratingPct": 100,
+      "online": true
+    }
+  },
+  {
+    "id": 85,
+    "gameId": "minecraft",
+    "category": "Донат серверов",
+    "title": "Игровые ресурсы x9",
+    "description": "Продажа: игровые ресурсы x9. Игра: Minecraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 27 дней.",
+    "price": 3130,
+    "currency": "₽",
+    "amount": 2,
+    "rarity": "epic",
+    "seller": {
+      "username": "VeteranDealer",
+      "deals": 6210,
+      "ratingPct": 100,
+      "online": false
+    }
+  },
+  {
+    "id": 86,
+    "gameId": "minecraft",
+    "category": "Донат серверов",
+    "title": "Игровые ресурсы x1",
+    "description": "Продажа: игровые ресурсы x1. Игра: Minecraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 2 дней.",
+    "price": 190,
+    "currency": "₽",
+    "amount": 8,
+    "rarity": "common",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": true
+    }
+  },
+  {
+    "id": 87,
+    "gameId": "minecraft",
+    "category": "Донат серверов",
+    "title": "Игровые ресурсы x2",
+    "description": "Продажа: игровые ресурсы x2. Игра: Minecraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 10 дней.",
+    "price": 9100,
+    "currency": "₽",
+    "amount": 5,
+    "rarity": "legendary",
+    "seller": {
+      "username": "CryptKeeper",
+      "deals": 356,
+      "ratingPct": 96,
+      "online": true
+    }
+  },
+  {
+    "id": 88,
+    "gameId": "minecraft",
+    "category": "Донат серверов",
+    "title": "Донат-привилегия VIP на 8 мес",
+    "description": "Продажа: донат-привилегия vip на 8 мес. Игра: Minecraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 15 дней.",
+    "price": 910,
+    "currency": "₽",
+    "amount": 31,
+    "rarity": "rare",
+    "seller": {
+      "username": "VeteranDealer",
+      "deals": 6210,
+      "ratingPct": 100,
+      "online": false
+    }
+  },
+  {
+    "id": 89,
+    "gameId": "minecraft",
+    "category": "Постройки",
+    "title": "Готовая постройка, 6 часов работы",
+    "description": "Продажа: готовая постройка, 6 часов работы. Игра: Minecraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 2 дней.",
+    "price": 1950,
+    "currency": "₽",
+    "amount": 29,
+    "rarity": "epic",
+    "seller": {
+      "username": "PixelBazaar",
+      "deals": 3021,
+      "ratingPct": 100,
+      "online": true
+    }
+  },
+  {
+    "id": 90,
+    "gameId": "minecraft",
+    "category": "Постройки",
+    "title": "Готовая постройка, 5 часов работы",
+    "description": "Продажа: готовая постройка, 5 часов работы. Игра: Minecraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 9 дней.",
+    "price": 250,
+    "currency": "₽",
+    "amount": 39,
+    "rarity": "common",
+    "seller": {
+      "username": "SunriseGoods",
+      "deals": 128,
+      "ratingPct": 94,
+      "online": false
+    }
+  },
+  {
+    "id": 91,
+    "gameId": "minecraft",
+    "category": "Постройки",
+    "title": "Мир с 4 биомами под ключ",
+    "description": "Продажа: мир с 4 биомами под ключ. Игра: Minecraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 20 дней.",
+    "price": 1630,
+    "currency": "₽",
+    "amount": 10,
+    "rarity": "epic",
+    "seller": {
+      "username": "VeteranDealer",
+      "deals": 6210,
+      "ratingPct": 100,
+      "online": false
+    }
+  },
+  {
+    "id": 92,
+    "gameId": "minecraft",
+    "category": "Постройки",
+    "title": "Мир с 7 биомами под ключ",
+    "description": "Продажа: мир с 7 биомами под ключ. Игра: Minecraft. Быстрая передача после оплаты, поддержка 24/7, гарантия 3 дней.",
+    "price": 13280,
+    "currency": "₽",
+    "amount": 18,
+    "rarity": "legendary",
+    "seller": {
+      "username": "VeteranDealer",
+      "deals": 6210,
+      "ratingPct": 100,
+      "online": true
+    }
+  },
+  {
+    "id": 93,
+    "gameId": "standoff2",
+    "category": "Аккаунты",
+    "title": "Старый аккаунт, 9 игр в библиотеке",
+    "description": "Продажа: старый аккаунт, 9 игр в библиотеке. Игра: Standoff 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 10 дней.",
+    "price": 3520,
+    "currency": "₽",
+    "amount": 46,
+    "rarity": "epic",
+    "seller": {
+      "username": "SunriseGoods",
+      "deals": 128,
+      "ratingPct": 94,
+      "online": true
+    }
+  },
+  {
+    "id": 94,
+    "gameId": "standoff2",
+    "category": "Аккаунты",
+    "title": "Аккаунт 6 lvl, полный доступ, почта в комплекте",
+    "description": "Продажа: аккаунт 6 lvl, полный доступ, почта в комплекте. Игра: Standoff 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 7 дней.",
+    "price": 13310,
+    "currency": "₽",
+    "amount": 9,
+    "rarity": "legendary",
+    "seller": {
+      "username": "PixelBazaar",
+      "deals": 3021,
+      "ratingPct": 100,
+      "online": false
+    }
+  },
+  {
+    "id": 95,
+    "gameId": "standoff2",
+    "category": "Аккаунты",
+    "title": "Аккаунт с редкими предметами, 3+ часов",
+    "description": "Продажа: аккаунт с редкими предметами, 3+ часов. Игра: Standoff 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 16 дней.",
+    "price": 3360,
+    "currency": "₽",
+    "amount": 48,
+    "rarity": "epic",
+    "seller": {
+      "username": "CryptKeeper",
+      "deals": 356,
+      "ratingPct": 96,
+      "online": true
+    }
+  },
+  {
+    "id": 96,
+    "gameId": "standoff2",
+    "category": "Голда",
+    "title": "500 голды, быстрая доставка",
+    "description": "Продажа: 500 голды, быстрая доставка. Игра: Standoff 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 23 дней.",
+    "price": 880,
+    "currency": "₽",
+    "amount": 4,
+    "rarity": "rare",
+    "seller": {
+      "username": "PixelBazaar",
+      "deals": 3021,
+      "ratingPct": 100,
+      "online": false
+    }
+  },
+  {
+    "id": 97,
+    "gameId": "standoff2",
+    "category": "Голда",
+    "title": "Голд-фарм 8к за сутки",
+    "description": "Продажа: голд-фарм 8к за сутки. Игра: Standoff 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 5 дней.",
+    "price": 2960,
+    "currency": "₽",
+    "amount": 12,
+    "rarity": "epic",
+    "seller": {
+      "username": "VeteranDealer",
+      "deals": 6210,
+      "ratingPct": 100,
+      "online": true
+    }
+  },
+  {
+    "id": 98,
+    "gameId": "standoff2",
+    "category": "Голда",
+    "title": "500 голды, быстрая доставка",
+    "description": "Продажа: 500 голды, быстрая доставка. Игра: Standoff 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 1 дней.",
+    "price": 170,
+    "currency": "₽",
+    "amount": 17,
+    "rarity": "common",
+    "seller": {
+      "username": "VeteranDealer",
+      "deals": 6210,
+      "ratingPct": 100,
+      "online": true
+    }
+  },
+  {
+    "id": 99,
+    "gameId": "standoff2",
+    "category": "Голда",
+    "title": "500 голды, быстрая доставка",
+    "description": "Продажа: 500 голды, быстрая доставка. Игра: Standoff 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 4 дней.",
+    "price": 13370,
+    "currency": "₽",
+    "amount": 36,
+    "rarity": "legendary",
+    "seller": {
+      "username": "SunriseGoods",
+      "deals": 128,
+      "ratingPct": 94,
+      "online": true
+    }
+  },
+  {
+    "id": 100,
+    "gameId": "standoff2",
+    "category": "Скины",
+    "title": "Набор скинов 4 шт, StatTrak",
+    "description": "Продажа: набор скинов 4 шт, stattrak. Игра: Standoff 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 13 дней.",
+    "price": 1030,
+    "currency": "₽",
+    "amount": 29,
+    "rarity": "rare",
+    "seller": {
+      "username": "RaidBoss_Shop",
+      "deals": 219,
+      "ratingPct": 98,
+      "online": true
+    }
+  },
+  {
+    "id": 101,
+    "gameId": "standoff2",
+    "category": "Скины",
+    "title": "Набор скинов 2 шт, StatTrak",
+    "description": "Продажа: набор скинов 2 шт, stattrak. Игра: Standoff 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 9 дней.",
+    "price": 2780,
+    "currency": "₽",
+    "amount": 39,
+    "rarity": "epic",
+    "seller": {
+      "username": "NightSeller",
+      "deals": 87,
+      "ratingPct": 93,
+      "online": true
+    }
+  },
+  {
+    "id": 102,
+    "gameId": "standoff2",
+    "category": "Скины",
+    "title": "Набор скинов 9 шт, StatTrak",
+    "description": "Продажа: набор скинов 9 шт, stattrak. Игра: Standoff 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 14 дней.",
+    "price": 180,
+    "currency": "₽",
+    "amount": 26,
+    "rarity": "common",
+    "seller": {
+      "username": "QuickLoot",
+      "deals": 44,
+      "ratingPct": 89,
+      "online": true
+    }
+  },
+  {
+    "id": 103,
+    "gameId": "standoff2",
+    "category": "Скины",
+    "title": "Скин-кейс x8 без наклеек",
+    "description": "Продажа: скин-кейс x8 без наклеек. Игра: Standoff 2. Быстрая передача после оплаты, поддержка 24/7, гарантия 7 дней.",
+    "price": 640,
+    "currency": "₽",
+    "amount": 15,
+    "rarity": "rare",
+    "seller": {
+      "username": "FrostMarket",
+      "deals": 1509,
+      "ratingPct": 99,
+      "online": true
+    }
+  },
+  {
+    "id": 104,
+    "gameId": "roblox",
+    "category": "Robux",
+    "title": "Robux пакет 5к с бонусом",
+    "description": "Продажа: robux пакет 5к с бонусом. Игра: Roblox. Быстрая передача после оплаты, поддержка 24/7, гарантия 17 дней.",
+    "price": 11220,
+    "currency": "₽",
+    "amount": 50,
+    "rarity": "legendary",
+    "seller": {
+      "username": "PixelBazaar",
+      "deals": 3021,
+      "ratingPct": 100,
+      "online": false
+    }
+  },
+  {
+    "id": 105,
+    "gameId": "roblox",
+    "category": "Robux",
+    "title": "200 Robux моментально",
+    "description": "Продажа: 200 robux моментально. Игра: Roblox. Быстрая передача после оплаты, поддержка 24/7, гарантия 17 дней.",
+    "price": 820,
+    "currency": "₽",
+    "amount": 8,
+    "rarity": "rare",
+    "seller": {
+      "username": "PixelBazaar",
+      "deals": 3021,
+      "ratingPct": 100,
+      "online": false
+    }
+  },
+  {
+    "id": 106,
+    "gameId": "roblox",
+    "category": "Robux",
+    "title": "800 Robux моментально",
+    "description": "Продажа: 800 robux моментально. Игра: Roblox. Быстрая передача после оплаты, поддержка 24/7, гарантия 7 дней.",
+    "price": 230,
+    "currency": "₽",
+    "amount": 21,
+    "rarity": "common",
+    "seller": {
+      "username": "SunriseGoods",
+      "deals": 128,
+      "ratingPct": 94,
+      "online": true
+    }
+  },
+  {
+    "id": 107,
+    "gameId": "roblox",
+    "category": "Аккаунты",
+    "title": "Аккаунт 7 lvl, полный доступ, почта в комплекте",
+    "description": "Продажа: аккаунт 7 lvl, полный доступ, почта в комплекте. Игра: Roblox. Быстрая передача после оплаты, поддержка 24/7, гарантия 16 дней.",
+    "price": 2900,
+    "currency": "₽",
+    "amount": 12,
+    "rarity": "epic",
+    "seller": {
+      "username": "RaidBoss_Shop",
+      "deals": 219,
+      "ratingPct": 98,
+      "online": false
+    }
+  },
+  {
+    "id": 108,
+    "gameId": "roblox",
+    "category": "Аккаунты",
+    "title": "Аккаунт 8 lvl, полный доступ, почта в комплекте",
+    "description": "Продажа: аккаунт 8 lvl, полный доступ, почта в комплекте. Игра: Roblox. Быстрая передача после оплаты, поддержка 24/7, гарантия 11 дней.",
+    "price": 900,
+    "currency": "₽",
+    "amount": 43,
+    "rarity": "rare",
+    "seller": {
+      "username": "SunriseGoods",
+      "deals": 128,
+      "ratingPct": 94,
+      "online": false
+    }
+  },
+  {
+    "id": 109,
+    "gameId": "roblox",
+    "category": "Аккаунты",
+    "title": "Старый аккаунт, 1 игр в библиотеке",
+    "description": "Продажа: старый аккаунт, 1 игр в библиотеке. Игра: Roblox. Быстрая передача после оплаты, поддержка 24/7, гарантия 6 дней.",
+    "price": 130,
+    "currency": "₽",
+    "amount": 46,
+    "rarity": "common",
+    "seller": {
+      "username": "RaidBoss_Shop",
+      "deals": 219,
+      "ratingPct": 98,
+      "online": true
+    }
+  },
+  {
+    "id": 110,
+    "gameId": "roblox",
+    "category": "Аккаунты",
+    "title": "Аккаунт 5 lvl, полный доступ, почта в комплекте",
+    "description": "Продажа: аккаунт 5 lvl, полный доступ, почта в комплекте. Игра: Roblox. Быстрая передача после оплаты, поддержка 24/7, гарантия 17 дней.",
+    "price": 840,
+    "currency": "₽",
+    "amount": 15,
+    "rarity": "rare",
+    "seller": {
+      "username": "VeteranDealer",
+      "deals": 6210,
+      "ratingPct": 100,
+      "online": false
+    }
+  },
+  {
+    "id": 111,
+    "gameId": "roblox",
+    "category": "Игровые предметы",
+    "title": "Редкий предмет уровня 2",
+    "description": "Продажа: редкий предмет уровня 2. Игра: Roblox. Быстрая передача после оплаты, поддержка 24/7, гарантия 4 дней.",
+    "price": 230,
+    "currency": "₽",
+    "amount": 31,
+    "rarity": "common",
+    "seller": {
+      "username": "NightSeller",
+      "deals": 87,
+      "ratingPct": 93,
+      "online": false
+    }
+  },
+  {
+    "id": 112,
+    "gameId": "roblox",
+    "category": "Игровые предметы",
+    "title": "Редкий предмет уровня 4",
+    "description": "Продажа: редкий предмет уровня 4. Игра: Roblox. Быстрая передача после оплаты, поддержка 24/7, гарантия 21 дней.",
+    "price": 930,
+    "currency": "₽",
+    "amount": 12,
+    "rarity": "rare",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": false
+    }
+  },
+  {
+    "id": 113,
+    "gameId": "roblox",
+    "category": "Игровые предметы",
+    "title": "Набор предметов x9",
+    "description": "Продажа: набор предметов x9. Игра: Roblox. Быстрая передача после оплаты, поддержка 24/7, гарантия 15 дней.",
+    "price": 220,
+    "currency": "₽",
+    "amount": 24,
+    "rarity": "common",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": true
+    }
+  },
+  {
+    "id": 114,
+    "gameId": "roblox",
+    "category": "Игровые предметы",
+    "title": "Редкий предмет уровня 9",
+    "description": "Продажа: редкий предмет уровня 9. Игра: Roblox. Быстрая передача после оплаты, поддержка 24/7, гарантия 17 дней.",
+    "price": 240,
+    "currency": "₽",
+    "amount": 7,
+    "rarity": "common",
+    "seller": {
+      "username": "QuickLoot",
+      "deals": 44,
+      "ratingPct": 89,
+      "online": false
+    }
+  },
+  {
+    "id": 115,
+    "gameId": "roblox",
+    "category": "Игровые предметы",
+    "title": "Редкий предмет уровня 2",
+    "description": "Продажа: редкий предмет уровня 2. Игра: Roblox. Быстрая передача после оплаты, поддержка 24/7, гарантия 6 дней.",
+    "price": 1850,
+    "currency": "₽",
+    "amount": 40,
+    "rarity": "epic",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": true
+    }
+  },
+  {
+    "id": 116,
+    "gameId": "pubg",
+    "category": "UC",
+    "title": "UC пакет 1к + скин",
+    "description": "Продажа: uc пакет 1к + скин. Игра: PUBG Mobile. Быстрая передача после оплаты, поддержка 24/7, гарантия 8 дней.",
+    "price": 2690,
+    "currency": "₽",
+    "amount": 29,
+    "rarity": "epic",
+    "seller": {
+      "username": "ShadowTrade",
+      "deals": 1284,
+      "ratingPct": 99,
+      "online": true
+    }
+  },
+  {
+    "id": 117,
+    "gameId": "pubg",
+    "category": "UC",
+    "title": "UC пакет 6к + скин",
+    "description": "Продажа: uc пакет 6к + скин. Игра: PUBG Mobile. Быстрая передача после оплаты, поддержка 24/7, гарантия 8 дней.",
+    "price": 2610,
+    "currency": "₽",
+    "amount": 45,
+    "rarity": "epic",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": true
+    }
+  },
+  {
+    "id": 118,
+    "gameId": "pubg",
+    "category": "UC",
+    "title": "400 UC без верификации",
+    "description": "Продажа: 400 uc без верификации. Игра: PUBG Mobile. Быстрая передача после оплаты, поддержка 24/7, гарантия 11 дней.",
+    "price": 230,
+    "currency": "₽",
+    "amount": 14,
+    "rarity": "common",
+    "seller": {
+      "username": "NightSeller",
+      "deals": 87,
+      "ratingPct": 93,
+      "online": true
+    }
+  },
+  {
+    "id": 119,
+    "gameId": "pubg",
+    "category": "UC",
+    "title": "UC пакет 3к + скин",
+    "description": "Продажа: uc пакет 3к + скин. Игра: PUBG Mobile. Быстрая передача после оплаты, поддержка 24/7, гарантия 26 дней.",
+    "price": 920,
+    "currency": "₽",
+    "amount": 44,
+    "rarity": "rare",
+    "seller": {
+      "username": "NightSeller",
+      "deals": 87,
+      "ratingPct": 93,
+      "online": true
+    }
+  },
+  {
+    "id": 120,
+    "gameId": "pubg",
+    "category": "Аккаунты",
+    "title": "Аккаунт с редкими предметами, 8+ часов",
+    "description": "Продажа: аккаунт с редкими предметами, 8+ часов. Игра: PUBG Mobile. Быстрая передача после оплаты, поддержка 24/7, гарантия 15 дней.",
+    "price": 3010,
+    "currency": "₽",
+    "amount": 12,
+    "rarity": "epic",
+    "seller": {
+      "username": "SunriseGoods",
+      "deals": 128,
+      "ratingPct": 94,
+      "online": false
+    }
+  },
+  {
+    "id": 121,
+    "gameId": "pubg",
+    "category": "Аккаунты",
+    "title": "Старый аккаунт, 5 игр в библиотеке",
+    "description": "Продажа: старый аккаунт, 5 игр в библиотеке. Игра: PUBG Mobile. Быстрая передача после оплаты, поддержка 24/7, гарантия 21 дней.",
+    "price": 1750,
+    "currency": "₽",
+    "amount": 17,
+    "rarity": "epic",
+    "seller": {
+      "username": "ShadowTrade",
+      "deals": 1284,
+      "ratingPct": 99,
+      "online": false
+    }
+  },
+  {
+    "id": 122,
+    "gameId": "pubg",
+    "category": "Аккаунты",
+    "title": "Аккаунт с редкими предметами, 3+ часов",
+    "description": "Продажа: аккаунт с редкими предметами, 3+ часов. Игра: PUBG Mobile. Быстрая передача после оплаты, поддержка 24/7, гарантия 2 дней.",
+    "price": 200,
+    "currency": "₽",
+    "amount": 7,
+    "rarity": "common",
+    "seller": {
+      "username": "QuickLoot",
+      "deals": 44,
+      "ratingPct": 89,
+      "online": true
+    }
+  },
+  {
+    "id": 123,
+    "gameId": "pubg",
+    "category": "Скины",
+    "title": "Редкий скин коллекции 5",
+    "description": "Продажа: редкий скин коллекции 5. Игра: PUBG Mobile. Быстрая передача после оплаты, поддержка 24/7, гарантия 15 дней.",
+    "price": 890,
+    "currency": "₽",
+    "amount": 49,
+    "rarity": "rare",
+    "seller": {
+      "username": "ShadowTrade",
+      "deals": 1284,
+      "ratingPct": 99,
+      "online": true
+    }
+  },
+  {
+    "id": 124,
+    "gameId": "pubg",
+    "category": "Скины",
+    "title": "Скин-кейс x3 без наклеек",
+    "description": "Продажа: скин-кейс x3 без наклеек. Игра: PUBG Mobile. Быстрая передача после оплаты, поддержка 24/7, гарантия 12 дней.",
+    "price": 11040,
+    "currency": "₽",
+    "amount": 50,
+    "rarity": "legendary",
+    "seller": {
+      "username": "PixelBazaar",
+      "deals": 3021,
+      "ratingPct": 100,
+      "online": false
+    }
+  },
+  {
+    "id": 125,
+    "gameId": "pubg",
+    "category": "Скины",
+    "title": "Редкий скин коллекции 6",
+    "description": "Продажа: редкий скин коллекции 6. Игра: PUBG Mobile. Быстрая передача после оплаты, поддержка 24/7, гарантия 30 дней.",
+    "price": 840,
+    "currency": "₽",
+    "amount": 40,
+    "rarity": "rare",
+    "seller": {
+      "username": "ShadowTrade",
+      "deals": 1284,
+      "ratingPct": 99,
+      "online": true
+    }
+  },
+  {
+    "id": 126,
+    "gameId": "pubg",
+    "category": "Скины",
+    "title": "Набор скинов 2 шт, StatTrak",
+    "description": "Продажа: набор скинов 2 шт, stattrak. Игра: PUBG Mobile. Быстрая передача после оплаты, поддержка 24/7, гарантия 8 дней.",
+    "price": 180,
+    "currency": "₽",
+    "amount": 33,
+    "rarity": "common",
+    "seller": {
+      "username": "CryptKeeper",
+      "deals": 356,
+      "ratingPct": 96,
+      "online": true
+    }
+  },
+  {
+    "id": 127,
+    "gameId": "pubg",
+    "category": "Скины",
+    "title": "Редкий скин коллекции 1",
+    "description": "Продажа: редкий скин коллекции 1. Игра: PUBG Mobile. Быстрая передача после оплаты, поддержка 24/7, гарантия 4 дней.",
+    "price": 10760,
+    "currency": "₽",
+    "amount": 5,
+    "rarity": "legendary",
+    "seller": {
+      "username": "NightSeller",
+      "deals": 87,
+      "ratingPct": 93,
+      "online": true
+    }
+  },
+  {
+    "id": 128,
+    "gameId": "brawlstars",
+    "category": "Гемы",
+    "title": "Гемы + скины бойцов x7",
+    "description": "Продажа: гемы + скины бойцов x7. Игра: Brawl Stars. Быстрая передача после оплаты, поддержка 24/7, гарантия 20 дней.",
+    "price": 1760,
+    "currency": "₽",
+    "amount": 50,
+    "rarity": "epic",
+    "seller": {
+      "username": "VeteranDealer",
+      "deals": 6210,
+      "ratingPct": 100,
+      "online": true
+    }
+  },
+  {
+    "id": 129,
+    "gameId": "brawlstars",
+    "category": "Гемы",
+    "title": "600 гемов быстро",
+    "description": "Продажа: 600 гемов быстро. Игра: Brawl Stars. Быстрая передача после оплаты, поддержка 24/7, гарантия 5 дней.",
+    "price": 11950,
+    "currency": "₽",
+    "amount": 29,
+    "rarity": "legendary",
+    "seller": {
+      "username": "CryptKeeper",
+      "deals": 356,
+      "ratingPct": 96,
+      "online": true
+    }
+  },
+  {
+    "id": 130,
+    "gameId": "brawlstars",
+    "category": "Гемы",
+    "title": "600 гемов быстро",
+    "description": "Продажа: 600 гемов быстро. Игра: Brawl Stars. Быстрая передача после оплаты, поддержка 24/7, гарантия 25 дней.",
+    "price": 2810,
+    "currency": "₽",
+    "amount": 21,
+    "rarity": "epic",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": false
+    }
+  },
+  {
+    "id": 131,
+    "gameId": "brawlstars",
+    "category": "Гемы",
+    "title": "Гемы + скины бойцов x6",
+    "description": "Продажа: гемы + скины бойцов x6. Игра: Brawl Stars. Быстрая передача после оплаты, поддержка 24/7, гарантия 24 дней.",
+    "price": 640,
+    "currency": "₽",
+    "amount": 20,
+    "rarity": "rare",
+    "seller": {
+      "username": "QuickLoot",
+      "deals": 44,
+      "ratingPct": 89,
+      "online": true
+    }
+  },
+  {
+    "id": 132,
+    "gameId": "brawlstars",
+    "category": "Гемы",
+    "title": "Гемы + скины бойцов x3",
+    "description": "Продажа: гемы + скины бойцов x3. Игра: Brawl Stars. Быстрая передача после оплаты, поддержка 24/7, гарантия 24 дней.",
+    "price": 480,
+    "currency": "₽",
+    "amount": 3,
+    "rarity": "rare",
+    "seller": {
+      "username": "ShadowTrade",
+      "deals": 1284,
+      "ratingPct": 99,
+      "online": true
+    }
+  },
+  {
+    "id": 133,
+    "gameId": "brawlstars",
+    "category": "Аккаунты",
+    "title": "Аккаунт 8 lvl, полный доступ, почта в комплекте",
+    "description": "Продажа: аккаунт 8 lvl, полный доступ, почта в комплекте. Игра: Brawl Stars. Быстрая передача после оплаты, поддержка 24/7, гарантия 8 дней.",
+    "price": 130,
+    "currency": "₽",
+    "amount": 16,
+    "rarity": "common",
+    "seller": {
+      "username": "FrostMarket",
+      "deals": 1509,
+      "ratingPct": 99,
+      "online": true
+    }
+  },
+  {
+    "id": 134,
+    "gameId": "brawlstars",
+    "category": "Аккаунты",
+    "title": "Старый аккаунт, 4 игр в библиотеке",
+    "description": "Продажа: старый аккаунт, 4 игр в библиотеке. Игра: Brawl Stars. Быстрая передача после оплаты, поддержка 24/7, гарантия 7 дней.",
+    "price": 1010,
+    "currency": "₽",
+    "amount": 7,
+    "rarity": "rare",
+    "seller": {
+      "username": "SunriseGoods",
+      "deals": 128,
+      "ratingPct": 94,
+      "online": false
+    }
+  },
+  {
+    "id": 135,
+    "gameId": "brawlstars",
+    "category": "Аккаунты",
+    "title": "Старый аккаунт, 7 игр в библиотеке",
+    "description": "Продажа: старый аккаунт, 7 игр в библиотеке. Игра: Brawl Stars. Быстрая передача после оплаты, поддержка 24/7, гарантия 12 дней.",
+    "price": 7820,
+    "currency": "₽",
+    "amount": 4,
+    "rarity": "legendary",
+    "seller": {
+      "username": "FrostMarket",
+      "deals": 1509,
+      "ratingPct": 99,
+      "online": true
+    }
+  },
+  {
+    "id": 136,
+    "gameId": "brawlstars",
+    "category": "Буст трофеев",
+    "title": "Лот 4",
+    "description": "Продажа: лот 4. Игра: Brawl Stars. Быстрая передача после оплаты, поддержка 24/7, гарантия 4 дней.",
+    "price": 2670,
+    "currency": "₽",
+    "amount": 19,
+    "rarity": "epic",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": true
+    }
+  },
+  {
+    "id": 137,
+    "gameId": "brawlstars",
+    "category": "Буст трофеев",
+    "title": "Лот 4",
+    "description": "Продажа: лот 4. Игра: Brawl Stars. Быстрая передача после оплаты, поддержка 24/7, гарантия 28 дней.",
+    "price": 140,
+    "currency": "₽",
+    "amount": 47,
+    "rarity": "common",
+    "seller": {
+      "username": "QuickLoot",
+      "deals": 44,
+      "ratingPct": 89,
+      "online": false
+    }
+  },
+  {
+    "id": 138,
+    "gameId": "brawlstars",
+    "category": "Буст трофеев",
+    "title": "Лот 8",
+    "description": "Продажа: лот 8. Игра: Brawl Stars. Быстрая передача после оплаты, поддержка 24/7, гарантия 18 дней.",
+    "price": 830,
+    "currency": "₽",
+    "amount": 29,
+    "rarity": "rare",
+    "seller": {
+      "username": "VeteranDealer",
+      "deals": 6210,
+      "ratingPct": 100,
+      "online": true
+    }
+  },
+  {
+    "id": 139,
+    "gameId": "brawlstars",
+    "category": "Буст трофеев",
+    "title": "Лот 9",
+    "description": "Продажа: лот 9. Игра: Brawl Stars. Быстрая передача после оплаты, поддержка 24/7, гарантия 21 дней.",
+    "price": 670,
+    "currency": "₽",
+    "amount": 35,
+    "rarity": "rare",
+    "seller": {
+      "username": "CryptKeeper",
+      "deals": 356,
+      "ratingPct": 96,
+      "online": false
+    }
+  },
+  {
+    "id": 140,
+    "gameId": "brawlstars",
+    "category": "Буст трофеев",
+    "title": "Лот 6",
+    "description": "Продажа: лот 6. Игра: Brawl Stars. Быстрая передача после оплаты, поддержка 24/7, гарантия 18 дней.",
+    "price": 910,
+    "currency": "₽",
+    "amount": 36,
+    "rarity": "rare",
+    "seller": {
+      "username": "GoldenMerchant",
+      "deals": 542,
+      "ratingPct": 97,
+      "online": false
+    }
+  }
+]

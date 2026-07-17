@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><%- include('partials/head', { pageTitle: 'Профиль' }) %></head>
+<body>
+<%- include('partials/header') %>
+
+<div class="container">
+  <div class="profile-head">
+    <h1><%= currentUser.username %></h1>
+    <p class="muted">Мои лоты: <%= myOffers.length %></p>
+    <a class="btn btn-accent" href="/sell">+ Новый лот</a>
+  </div>
+
+  <% if (myOffers.length === 0) { %>
+    <div class="empty-state">
+      <div class="big">📦</div>
+      <p>Вы ещё не разместили ни одного лота.</p>
+    </div>
+  <% } else { %>
+    <div class="offer-list" style="margin-top:20px">
+      <% myOffers.forEach(function(o){ %>
+        <a class="offer-row" href="/offer/<%= o.id %>" style="--rc: var(--rarity-<%= o.rarity %>)">
+          <span class="rc-bar"></span>
+          <span class="title-col">
+            <span class="name"><%= o.title %></span>
+            <span class="sub"><span class="badge r-<%= o.rarity %>"><%= o.rarity %></span> &nbsp;<%= o.category %></span>
+          </span>
+          <span class="seller-col"><span>Остаток: ×<%= o.amount %></span></span>
+          <span class="amount-col"></span>
+          <span class="price-col"><%= o.price %> ₽</span>
+        </a>
+      <% }) %>
+    </div>
+  <% } %>
+</div>
+
+<%- include('partials/footer') %>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><%- include('partials/head', { pageTitle: game.name }) %></head>
+<body>
+<%- include('partials/header') %>
+<%- include('partials/ticker') %>
+
+<div class="container">
+  <div class="game-hero">
+    <span class="icon-big"><%= game.icon %></span>
+    <div>
+      <h1><%= game.name %></h1>
+      <div class="muted">Категории: <%= game.categories.join(', ') %></div>
+    </div>
+  </div>
+
+  <div class="toolbar">
+    <div class="tabs">
+      <a class="tab <%= category === 'Все' ? 'active' : '' %>" href="/game/<%= game.id %>?sort=<%= sort %>">Все</a>
+      <% game.categories.forEach(function(c){ %>
+        <a class="tab <%= category === c ? 'active' : '' %>" href="/game/<%= game.id %>?category=<%= encodeURIComponent(c) %>&sort=<%= sort %>"><%= c %></a>
+      <% }) %>
+    </div>
+    <form method="GET" action="/game/<%= game.id %>">
+      <input type="hidden" name="category" value="<%= category %>">
+      <select class="sort-select" name="sort" onchange="this.form.submit()">
+        <option value="popular" <%= sort==='popular'?'selected':'' %>>По популярности</option>
+        <option value="price_asc" <%= sort==='price_asc'?'selected':'' %>>Сначала дешевле</option>
+        <option value="price_desc" <%= sort==='price_desc'?'selected':'' %>>Сначала дороже</option>
+      </select>
+    </form>
+  </div>
+
+  <% if (offers.length === 0) { %>
+    <div class="empty-state">
+      <div class="big">🗃️</div>
+      <p>В этой категории пока нет лотов.</p>
+      <a class="btn btn-accent" href="/sell">Стать первым продавцом</a>
+    </div>
+  <% } else { %>
+    <div class="offer-list">
+      <% offers.forEach(function(o){ %>
+        <a class="offer-row" href="/offer/<%= o.id %>" style="--rc: var(--rarity-<%= o.rarity %>)">
+          <span class="rc-bar"></span>
+          <span class="title-col">
+            <span class="name"><%= o.title %></span>
+            <span class="sub"><span class="badge r-<%= o.rarity %>"><%= o.rarity %></span> &nbsp;<%= o.category %></span>
+          </span>
+          <span class="seller-col">
+            <span class="name"><span class="<%= o.seller.online ? 'dot-online' : 'dot-offline' %>"></span> <%= o.seller.username %></span>
+            <span><%= o.seller.deals %> сделок · <%= o.seller.ratingPct %>%</span>
+          </span>
+          <span class="amount-col">×<%= o.amount %></span>
+          <span class="price-col"><%= o.price %> ₽</span>
+        </a>
+      <% }) %>
+    </div>
+  <% } %>
+</div>
+
+<%- include('partials/footer') %>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><%- include('partials/head') %></head>
+<body>
+<%- include('partials/header') %>
+<%- include('partials/ticker') %>
+
+<div class="hero">
+  <div class="container">
+    <h1>Покупай и продавай <span class="accent-word">игровые ценности</span> напрямую</h1>
+    <p>Аккаунты, внутриигровая валюта, предметы и буст рейтинга от проверенных продавцов. Без переплат посредникам.</p>
+    <form class="search-form" style="max-width:460px" action="/search" method="GET">
+      <input type="text" name="q" placeholder="Например: CS2, Genshin, буст ранга...">
+      <button type="submit">Найти</button>
+    </form>
+  </div>
+</div>
+
+<div class="container section">
+  <div class="section-head">
+    <h2>Популярные игры</h2>
+    <span class="muted"><%= games.length %> категорий</span>
+  </div>
+  <div class="game-grid">
+    <% games.forEach(function(g){ %>
+      <a class="game-card" href="/game/<%= g.id %>">
+        <span class="icon"><%= g.icon %></span>
+        <h3><%= g.name %></h3>
+        <span class="count"><%= g.count %> лотов</span>
+      </a>
+    <% }) %>
+  </div>
+</div>
+
+<div class="container section">
+  <div class="section-head">
+    <h2>В топе у проверенных продавцов</h2>
+    <span class="muted">по числу сделок</span>
+  </div>
+  <div class="trend-grid">
+    <% trending.forEach(function(o){ %>
+      <a class="rarity-card r-<%= o.rarity %>" href="/offer/<%= o.id %>">
+        <span class="cat"><%= o.category %></span>
+        <h4><%= o.title %></h4>
+        <span class="price"><%= o.price %> ₽</span>
+        <span class="seller-row">
+          <span class="<%= o.seller.online ? 'dot-online' : 'dot-offline' %>"></span>
+          <%= o.seller.username %> · <%= o.seller.ratingPct %>%
+        </span>
+      </a>
+    <% }) %>
+  </div>
+</div>
+
+<%- include('partials/footer') %>
+</body>
+</html>

@@ -1,0 +1,14 @@
+[
+  { "id": "cs2", "name": "Counter-Strike 2", "icon": "🔫", "categories": ["Скины", "Аккаунты", "Буст ранга"] },
+  { "id": "dota2", "name": "Dota 2", "icon": "🛡️", "categories": ["Предметы", "Аккаунты", "Буст MMR"] },
+  { "id": "genshin", "name": "Genshin Impact", "icon": "⚔️", "categories": ["Аккаунты", "Примогемы", "Прокачка"] },
+  { "id": "valorant", "name": "Valorant", "icon": "🎯", "categories": ["Аккаунты", "Скины", "Буст ранга"] },
+  { "id": "gta5", "name": "GTA V Online", "icon": "🚗", "categories": ["Игровая валюта", "Аккаунты", "Прокачка"] },
+  { "id": "wow", "name": "World of Warcraft", "icon": "🐉", "categories": ["Голда", "Аккаунты", "Буст рейтинга"] },
+  { "id": "fortnite", "name": "Fortnite", "icon": "🪂", "categories": ["Аккаунты", "В-баксы", "Скины"] },
+  { "id": "minecraft", "name": "Minecraft", "icon": "⛏️", "categories": ["Аккаунты", "Донат серверов", "Постройки"] },
+  { "id": "standoff2", "name": "Standoff 2", "icon": "🎮", "categories": ["Аккаунты", "Голда", "Скины"] },
+  { "id": "roblox", "name": "Roblox", "icon": "🧱", "categories": ["Robux", "Аккаунты", "Игровые предметы"] },
+  { "id": "pubg", "name": "PUBG Mobile", "icon": "🪖", "categories": ["UC", "Аккаунты", "Скины"] },
+  { "id": "brawlstars", "name": "Brawl Stars", "icon": "🌟", "categories": ["Гемы", "Аккаунты", "Буст трофеев"] }
+]

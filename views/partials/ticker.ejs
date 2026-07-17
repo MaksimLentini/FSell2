@@ -1,0 +1,7 @@
+<div class="ticker-wrap">
+  <div class="ticker">
+    <% [...tickerItems, ...tickerItems].forEach(function(t){ %>
+      <span class="ticker-item"><b>💰 <%= t.buyer %></b> купил «<%= t.title %>» (<%= t.game %>) за <span class="amt"><%= t.price %> ₽</span></span>
+    <% }) %>
+  </div>
+</div>
